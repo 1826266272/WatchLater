@@ -2,7 +2,7 @@
 const MovieCard = ({ movie }) => {
     return(
         <>
-            <div className="relative flex items-center justify-center flex-col">
+            <div className="relative flex justify-start flex-col">
                 <div>
                     <img src={movie.poster} alt= {movie.title} className="w-full h-full object-cover rounded-[20px]"/>
                 </div>
